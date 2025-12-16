@@ -1,30 +1,99 @@
-# dependencies
-/node_modules
-/.pnp
+# ---------------------------------------
+# Dependencies
+# ---------------------------------------
+node_modules/
+.pnp/
 .pnp.js
 
-# testing
-/coverage
+# Yarn v2 Zero-Installs
+.yarn/*
+!.yarn/patches
+!.yarn/plugins
+!.yarn/releases
+!.yarn/sdks
+!.yarn/versions
 
-# next.js
-/.next/
-/out/
+# ---------------------------------------
+# Next.js
+# ---------------------------------------
+.next/
+out/
 
-# production
-/build
+# Cache
+.next/cache/
+.next/static/
 
-# misc
+# ---------------------------------------
+# Production & Build Output
+# ---------------------------------------
+build/
+dist/
+public/build/
+public/static/
+*.log
+
+# ---------------------------------------
+# Editor & System Files
+# ---------------------------------------
 .DS_Store
+Thumbs.db
 *.pem
+*.swp
+*.swo
 
-# debug
+# VS Code
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+
+# JetBrains
+.idea/
+
+# ---------------------------------------
+# Logs
+# ---------------------------------------
 npm-debug.log*
 yarn-debug.log*
+pnpm-debug.log*
 ts-debug.log*
+logs/
+*.log
 
-# local env files
-.env*.local
+# ---------------------------------------
+# Local environment variables
+# ---------------------------------------
 .env
+.env.*.local
+.env.local
+.env.development.local
+.env.production.local
+.env.test.local
 
-# vercel
+# ---------------------------------------
+# Vercel / Netlify
+# ---------------------------------------
 .vercel
+.netlify
+
+# ---------------------------------------
+# Temporary Files
+# ---------------------------------------
+tmp/
+temp/
+*.tmp
+*.temp
+
+# ---------------------------------------
+# GitHub Copilot / AI-generated caches (if any tools generate)
+# ---------------------------------------
+.copilot/
+.ai-cache/
+.generator-cache/
+
+# ---------------------------------------
+# OS-Generated
+# ---------------------------------------
+ehthumbs.db
+Icon?

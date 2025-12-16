@@ -82,3 +82,4 @@ Built with modern web technologies for performance and scalability:
 ---
 
 Built with ❤️ by Rapid UI Team.
+
